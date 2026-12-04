@@ -127,11 +127,11 @@
       </categories>
       <tags>
         <tag>教程</tag>
+        <tag>USB</tag>
         <tag>FB</tag>
         <tag>patcher</tag>
         <tag>framebuffer</tag>
         <tag>帧缓冲</tag>
-        <tag>USB</tag>
         <tag>audio</tag>
         <tag>VRAM</tag>
       </tags>
@@ -234,8 +234,8 @@ MD5 (macOS Catalina 10.15.7(19H2) Installer <span class="hljs-keyword">for</span
       </categories>
       <tags>
         <tag>AppleALC</tag>
-        <tag>AppleHDA</tag>
         <tag>声卡仿冒</tag>
+        <tag>AppleHDA</tag>
       </tags>
   </entry>
   <entry>
@@ -246,10 +246,10 @@ MD5 (macOS Catalina 10.15.7(19H2) Installer <span class="hljs-keyword">for</span
         <category>教程</category>
       </categories>
       <tags>
-        <tag>安装</tag>
-        <tag>常见问题</tag>
         <tag>10.13</tag>
         <tag>High Sierra</tag>
+        <tag>安装</tag>
+        <tag>常见问题</tag>
         <tag>EDID</tag>
         <tag>屏蔽独显</tag>
         <tag>花屏</tag>
@@ -412,8 +412,8 @@ MD5 (macOS Catalina 10.15.7(19H2) Installer <span class="hljs-keyword">for</span
         <category>教程</category>
       </categories>
       <tags>
-        <tag>安装</tag>
         <tag>High Sierra</tag>
+        <tag>安装</tag>
       </tags>
   </entry>
   <entry>
@@ -869,9 +869,9 @@ MD5 (macOS Catalina 10.15.2(19C57) Installer <span class="hljs-keyword">for</spa
         <tag>安装</tag>
         <tag>macOS</tag>
         <tag>教程</tag>
-        <tag>联想</tag>
         <tag>小新air</tag>
         <tag>2018</tag>
+        <tag>联想</tag>
         <tag>Air 13 IWL</tag>
       </tags>
   </entry>
@@ -1045,8 +1045,8 @@ MD5 (macOS Monterey 12.0 Beta7 20A5522h Installer <span class="hljs-keyword">for
         <tag>安装</tag>
         <tag>macOS</tag>
         <tag>教程</tag>
-        <tag>天逸510s Mini</tag>
         <tag>联想</tag>
+        <tag>天逸510s Mini</tag>
       </tags>
   </entry>
   <entry>
@@ -1913,12 +1913,12 @@ MD5 (macOS Mojave 10.14(18A391) Installer with Clover 4674.dmg) = 87928afc8f6d4d
         <category>教程</category>
       </categories>
       <tags>
-        <tag>常见问题</tag>
-        <tag>Lilu</tag>
         <tag>10.12</tag>
         <tag>10.13</tag>
         <tag>Sierra</tag>
         <tag>High Sierra</tag>
+        <tag>Lilu</tag>
+        <tag>常见问题</tag>
         <tag>Plugins</tag>
         <tag>Clover</tag>
         <tag>platform-id</tag>
@@ -2072,8 +2072,8 @@ MD5 (macOS Mojave 10.14(18A391) Installer with Clover 4674.dmg) = 87928afc8f6d4d
         <category>镜像</category>
       </categories>
       <tags>
-        <tag>安装</tag>
         <tag>Sierra</tag>
+        <tag>安装</tag>
         <tag>10.12.6</tag>
         <tag>镜像</tag>
         <tag>dmg</tag>
