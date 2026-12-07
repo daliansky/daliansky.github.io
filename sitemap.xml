@@ -2,6 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://blog.daliansky.net/about/index.html</loc>
+    
+    <lastmod>2026-12-07T02:45:35.487Z</lastmod>
+    
+  </url>
+  
+  <url>
     <loc>https://blog.daliansky.net/Unlock-MSR-0xE2-with-CFGLOCK.html</loc>
     
     <lastmod>2026-12-07T02:23:31.823Z</lastmod>
@@ -82,13 +89,6 @@
     <loc>https://blog.daliansky.net/tags/index.html</loc>
     
     <lastmod>2026-07-10T01:51:04.657Z</lastmod>
-    
-  </url>
-  
-  <url>
-    <loc>https://blog.daliansky.net/about/index.html</loc>
-    
-    <lastmod>2026-07-10T01:51:04.654Z</lastmod>
     
   </url>
   
