@@ -2,6 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://blog.daliansky.net/Hackintosh-long-term-maintenance-model-checklist.html</loc>
+    
+    <lastmod>2026-12-07T05:27:54.829Z</lastmod>
+    
+  </url>
+  
+  <url>
     <loc>https://blog.daliansky.net/about/index.html</loc>
     
     <lastmod>2026-12-07T02:45:35.487Z</lastmod>
@@ -12,13 +19,6 @@
     <loc>https://blog.daliansky.net/Unlock-MSR-0xE2-with-CFGLOCK.html</loc>
     
     <lastmod>2026-12-07T02:23:31.823Z</lastmod>
-    
-  </url>
-  
-  <url>
-    <loc>https://blog.daliansky.net/Hackintosh-long-term-maintenance-model-checklist.html</loc>
-    
-    <lastmod>2026-12-07T01:08:50.145Z</lastmod>
     
   </url>
   
