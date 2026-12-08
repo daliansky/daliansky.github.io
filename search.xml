@@ -24,9 +24,9 @@
       </categories>
       <tags>
         <tag>安装</tag>
-        <tag>教程</tag>
         <tag>macOS</tag>
         <tag>Sequoia</tag>
+        <tag>教程</tag>
         <tag>FN60G</tag>
         <tag>FA880</tag>
         <tag>FEVM</tag>
@@ -41,9 +41,9 @@
       </categories>
       <tags>
         <tag>安装</tag>
-        <tag>教程</tag>
         <tag>macOS</tag>
         <tag>Sequoia</tag>
+        <tag>教程</tag>
       </tags>
   </entry>
   <entry>
@@ -123,11 +123,11 @@
       </categories>
       <tags>
         <tag>教程</tag>
+        <tag>USB</tag>
         <tag>FB</tag>
         <tag>patcher</tag>
         <tag>framebuffer</tag>
         <tag>帧缓冲</tag>
-        <tag>USB</tag>
         <tag>audio</tag>
         <tag>VRAM</tag>
       </tags>
@@ -155,8 +155,8 @@
       </categories>
       <tags>
         <tag>安装</tag>
-        <tag>教程</tag>
         <tag>macOS</tag>
+        <tag>教程</tag>
         <tag>Ventura</tag>
         <tag>HX80G</tag>
         <tag>HX90G</tag>
@@ -242,10 +242,10 @@ MD5 (macOS Catalina 10.15.7(19H2) Installer <span class="keyword">for</span> Clo
         <category>教程</category>
       </categories>
       <tags>
-        <tag>10.13</tag>
-        <tag>High Sierra</tag>
         <tag>安装</tag>
         <tag>常见问题</tag>
+        <tag>10.13</tag>
+        <tag>High Sierra</tag>
         <tag>EDID</tag>
         <tag>屏蔽独显</tag>
         <tag>花屏</tag>
@@ -303,8 +303,8 @@ MD5 (macOS Catalina 10.15.7(19H2) Installer <span class="keyword">for</span> Clo
       </categories>
       <tags>
         <tag>安装</tag>
-        <tag>教程</tag>
         <tag>macOS</tag>
+        <tag>教程</tag>
         <tag>联想</tag>
         <tag>小新Pro</tag>
         <tag>PRO 13 2019 IML</tag>
@@ -408,8 +408,8 @@ MD5 (macOS Catalina 10.15.7(19H2) Installer <span class="keyword">for</span> Clo
         <category>教程</category>
       </categories>
       <tags>
-        <tag>High Sierra</tag>
         <tag>安装</tag>
+        <tag>High Sierra</tag>
       </tags>
   </entry>
   <entry>
@@ -436,8 +436,8 @@ MD5 (macOS Catalina 10.15.7(19H2) Installer <span class="keyword">for</span> Clo
       </categories>
       <tags>
         <tag>安装</tag>
-        <tag>教程</tag>
         <tag>macOS</tag>
+        <tag>教程</tag>
         <tag>Sonoma</tag>
         <tag>NUC</tag>
         <tag>INTEL</tag>
@@ -508,8 +508,8 @@ MD5 (macOS Monterey 12.1 21C52 Installer <span class="keyword">for</span> OpenCo
       </categories>
       <tags>
         <tag>安装</tag>
-        <tag>教程</tag>
         <tag>macOS</tag>
+        <tag>教程</tag>
         <tag>Monterey</tag>
         <tag>S500</tag>
         <tag>morefine</tag>
@@ -863,8 +863,8 @@ MD5 (macOS Catalina 10.15.2(19C57) Installer <span class="keyword">for</span> Cl
       </categories>
       <tags>
         <tag>安装</tag>
-        <tag>教程</tag>
         <tag>macOS</tag>
+        <tag>教程</tag>
         <tag>联想</tag>
         <tag>小新air</tag>
         <tag>2018</tag>
@@ -998,8 +998,8 @@ MD5 (macOS Mojave 10.14.4(18E226) Installer with Clover 4903.dmg) = ee923768b291
       </categories>
       <tags>
         <tag>安装</tag>
-        <tag>教程</tag>
         <tag>macOS</tag>
+        <tag>教程</tag>
         <tag>Sonoma</tag>
         <tag>NUC</tag>
         <tag>INTEL</tag>
@@ -1047,8 +1047,8 @@ MD5 (macOS Monterey 12.0 Beta7 20A5522h Installer <span class="keyword">for</spa
       <tags>
         <tag>BigSur</tag>
         <tag>安装</tag>
-        <tag>教程</tag>
         <tag>macOS</tag>
+        <tag>教程</tag>
         <tag>天逸510s Mini</tag>
         <tag>联想</tag>
       </tags>
@@ -1477,9 +1477,9 @@ MD5 (macOS Mojave 10.14(18A391) Installer with Clover 4674.dmg) = 87928afc8f6d4d
         <category>教程</category>
       </categories>
       <tags>
-        <tag>framebuffer</tag>
         <tag>Mojave</tag>
         <tag>10.14</tag>
+        <tag>framebuffer</tag>
         <tag>10.13.6</tag>
         <tag>17G2112</tag>
         <tag>patch</tag>
@@ -1674,8 +1674,8 @@ MD5 (macOS Mojave 10.14(18A391) Installer with Clover 4674.dmg) = 87928afc8f6d4d
       </categories>
       <tags>
         <tag>安装</tag>
-        <tag>教程</tag>
         <tag>macOS</tag>
+        <tag>教程</tag>
         <tag>小米Pro</tag>
         <tag>XiaoMi-Pro</tag>
         <tag>XiaoMiPro</tag>
@@ -1917,13 +1917,13 @@ MD5 (macOS Mojave 10.14(18A391) Installer with Clover 4674.dmg) = 87928afc8f6d4d
         <category>教程</category>
       </categories>
       <tags>
+        <tag>常见问题</tag>
         <tag>Lilu</tag>
         <tag>10.12</tag>
         <tag>10.13</tag>
         <tag>Sierra</tag>
         <tag>High Sierra</tag>
         <tag>Plugins</tag>
-        <tag>常见问题</tag>
         <tag>Clover</tag>
         <tag>platform-id</tag>
         <tag>Patch</tag>
@@ -2076,8 +2076,8 @@ MD5 (macOS Mojave 10.14(18A391) Installer with Clover 4674.dmg) = 87928afc8f6d4d
         <category>镜像</category>
       </categories>
       <tags>
-        <tag>Sierra</tag>
         <tag>安装</tag>
+        <tag>Sierra</tag>
         <tag>10.12.6</tag>
         <tag>镜像</tag>
         <tag>dmg</tag>
