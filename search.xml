@@ -242,10 +242,10 @@ MD5 (macOS Catalina 10.15.7(19H2) Installer <span class="keyword">for</span> Clo
         <category>教程</category>
       </categories>
       <tags>
-        <tag>10.13</tag>
-        <tag>High Sierra</tag>
         <tag>安装</tag>
         <tag>常见问题</tag>
+        <tag>10.13</tag>
+        <tag>High Sierra</tag>
         <tag>EDID</tag>
         <tag>屏蔽独显</tag>
         <tag>花屏</tag>
@@ -408,8 +408,8 @@ MD5 (macOS Catalina 10.15.7(19H2) Installer <span class="keyword">for</span> Clo
         <category>教程</category>
       </categories>
       <tags>
-        <tag>High Sierra</tag>
         <tag>安装</tag>
+        <tag>High Sierra</tag>
       </tags>
   </entry>
   <entry>
@@ -1477,9 +1477,9 @@ MD5 (macOS Mojave 10.14(18A391) Installer with Clover 4674.dmg) = 87928afc8f6d4d
         <category>教程</category>
       </categories>
       <tags>
+        <tag>framebuffer</tag>
         <tag>Mojave</tag>
         <tag>10.14</tag>
-        <tag>framebuffer</tag>
         <tag>10.13.6</tag>
         <tag>17G2112</tag>
         <tag>patch</tag>
@@ -1917,12 +1917,12 @@ MD5 (macOS Mojave 10.14(18A391) Installer with Clover 4674.dmg) = 87928afc8f6d4d
         <category>教程</category>
       </categories>
       <tags>
+        <tag>Lilu</tag>
+        <tag>常见问题</tag>
         <tag>10.12</tag>
         <tag>10.13</tag>
         <tag>Sierra</tag>
         <tag>High Sierra</tag>
-        <tag>Lilu</tag>
-        <tag>常见问题</tag>
         <tag>Plugins</tag>
         <tag>Clover</tag>
         <tag>platform-id</tag>
@@ -2076,8 +2076,8 @@ MD5 (macOS Mojave 10.14(18A391) Installer with Clover 4674.dmg) = 87928afc8f6d4d
         <category>镜像</category>
       </categories>
       <tags>
-        <tag>Sierra</tag>
         <tag>安装</tag>
+        <tag>Sierra</tag>
         <tag>10.12.6</tag>
         <tag>镜像</tag>
         <tag>dmg</tag>
